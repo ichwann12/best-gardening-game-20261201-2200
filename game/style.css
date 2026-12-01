@@ -1,0 +1,37 @@
+/* Lunar Plot — page chrome around the canvas. The game itself is drawn on
+   the canvas; this only centres it on a night-sky page. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #070a1c; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+#stage { text-align: center; padding: 12px; }
+#garden {
+  display: block;
+  width: min(1280px, 96vw);
+  height: auto;
+  border-radius: 14px;
+  box-shadow: 0 0 60px rgba(124, 58, 237, 0.35), 0 8px 30px rgba(0, 0, 0, 0.6);
+  cursor: pointer;
+}
+#help {
+  color: #94a3b8;
+  font-size: 13px;
+  line-height: 1.5;
+  max-width: 900px;
+  margin: 10px auto 0;
+}
+#autotest-results {
+  color: #e2e8f0;
+  background: #0f173c;
+  text-align: left;
+  font-size: 12px;
+  padding: 12px;
+  max-width: 900px;
+  margin: 10px auto;
+  white-space: pre-wrap;
+}
